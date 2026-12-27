@@ -154,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Rahulms160706/LeetCode_Problems_Solved/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3768-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/Rahulms160706/LeetCode_Problems_Solved/tree/master/3768-check-if-digits-are-equal-in-string-after-operations-i) |
 | [3872-find-most-frequent-vowel-and-consonant](https://github.com/Rahulms160706/LeetCode_Problems_Solved/tree/master/3872-find-most-frequent-vowel-and-consonant) |
+| [3894-traffic-signal-color](https://github.com/Rahulms160706/LeetCode_Problems_Solved/tree/master/3894-traffic-signal-color) |
 ## Counting
 |  |
 | ------- |
@@ -247,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3768-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/Rahulms160706/LeetCode_Problems_Solved/tree/master/3768-check-if-digits-are-equal-in-string-after-operations-i) |
 | [3783-mirror-distance-of-an-integer](https://github.com/Rahulms160706/LeetCode_Problems_Solved/tree/master/3783-mirror-distance-of-an-integer) |
 | [3875-construct-uniform-parity-array-i](https://github.com/Rahulms160706/LeetCode_Problems_Solved/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/Rahulms160706/LeetCode_Problems_Solved/tree/master/3894-traffic-signal-color) |
 | [4051-remove-zeros-in-decimal-representation](https://github.com/Rahulms160706/LeetCode_Problems_Solved/tree/master/4051-remove-zeros-in-decimal-representation) |
 ## Recursion
 |  |
@@ -334,6 +336,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3616-make-array-elements-equal-to-zero](https://github.com/Rahulms160706/LeetCode_Problems_Solved/tree/master/3616-make-array-elements-equal-to-zero) |
 | [3768-check-if-digits-are-equal-in-string-after-operations-i](https://github.com/Rahulms160706/LeetCode_Problems_Solved/tree/master/3768-check-if-digits-are-equal-in-string-after-operations-i) |
 | [3842-toggle-light-bulbs](https://github.com/Rahulms160706/LeetCode_Problems_Solved/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Rahulms160706/LeetCode_Problems_Solved/tree/master/3894-traffic-signal-color) |
 | [4051-remove-zeros-in-decimal-representation](https://github.com/Rahulms160706/LeetCode_Problems_Solved/tree/master/4051-remove-zeros-in-decimal-representation) |
 ## Binary Search
 |  |
